@@ -166,6 +166,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 - **[2026 AEO / GEO Benchmarks Report](https://www.conductor.com/academy/aeo-geo-benchmarks-report/)** *(Conductor, 2026)* — Large-scale referral traffic and AI citation share analysis across `13,770` enterprise domains.
 - **[How Vercel Adapts SEO for LLMs and AI Search](https://vercel.com/blog/how-were-adapting-seo-for-llms-and-ai-search)** *(Vercel Engineering)* — First-party engineering walkthrough on SSR payload clarity, docs structure, and bot telemetry.
 - **[Which Accounting Software Do ChatGPT, Gemini and Claude Recommend? (`150` Answers to `50` Buyer Questions)](https://staila.app/reports/accounting-software)** *(Staila, Dec 2026)* — Brand-mention share across three assistants via official APIs: five vendors take `70%` of all mentions and QuickBooks is named first in `88` of `141` answers; per-answer CSV released under CC BY 4.0 on [Hugging Face](https://huggingface.co/datasets/staila/ai-recommendations-accounting-software).
+- **[The Absence Index, September 2026 (`2,095` Answers to `140` Buyer Questions)](https://doi.org/10.5281/zenodo.22907695)** *(Broadcastwell, Sep 2026)*: Which of 286 software companies ChatGPT, Claude, Perplexity, Google AI Overviews and Google AI Mode name in 14 categories, three runs per question, with 95% intervals; every answer and its links are open under CC BY 4.0.
 
 ---
 
